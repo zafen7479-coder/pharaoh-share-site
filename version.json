@@ -1,8 +1,8 @@
 {
-  "versionCode": 30,
-  "versionName": "1.0.8",
+  "versionCode": 33,
+  "versionName": "1.0.11",
   "url": "https://zafen7479-coder.github.io/pharaoh-share-site/app/pharaoh-share.apk",
-  "size": 8320629,
-  "sha256": "71128b9e38887a73ce7cc02e3ace9a79e33bcb75cbd4217623db7588e6dff34a",
-  "notes": "R8: تشويش + تقليص موارد"
+  "size": 8321365,
+  "sha256": "a62225930f4a192c38e2c3949e9eed8f411aa2ce1b8aceefdebe653f0a8937d8",
+  "notes": "مكان حفظ قابل للتغيير + تحذير الويب شير + إرسال بضغطة على الجهاز + الخطوط من assets"
 }
